@@ -69,15 +69,15 @@ export function Header() { return `
             </li>
 
             <li>
-              <a href="#" class="text-gray-800 hover:text-gray-300"> Blog </a>
+              <a href="/blog.html" class="text-gray-800 hover:text-gray-300"> Blog </a>
             </li>
 
             <li>
-              <a href="#" class="text-gray-800 hover:text-gray-300"> FAQs </a>
+              <a href="/faqs.html" class="text-gray-800 hover:text-gray-300"> FAQs </a>
             </li>
 
             <li>
-              <a href="#" class="text-gray-800 hover:text-gray-300"> Contact </a>
+              <a href="/contact.html" class="text-gray-800 hover:text-gray-300"> Contact </a>
             </li>
           </ul>
         </div>
@@ -95,15 +95,15 @@ export function Header() { return `
           </li>
 
           <li>
-            <a href="#" class="block py-2 px-3 text-gray-800">Blog</a>
+            <a href="/blog.html" class="block py-2 px-3 text-gray-800">Blog</a>
           </li>
 
           <li>
-            <a href="#" class="block py-2 px-3 text-gray-800">FAQs</a>
+            <a href="/faqs.html" class="block py-2 px-3 text-gray-800">FAQs</a>
           </li>
 
           <li>
-            <a href="#" class="block py-2 px-3 text-gray-800">Contact</a>
+            <a href="/contact.html" class="block py-2 px-3 text-gray-800">Contact</a>
           </li>
         </ul>
       </div>

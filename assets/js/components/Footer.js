@@ -6,19 +6,19 @@ export function Footer() {
       </a>
       <ul class="flex flex-wrap justify-center items-center mb-6 text-gray-800 dark:text-white">
           <li>
-              <a href="#" class="mr-4 hover:underline md:mr-6 ">About</a>
+              <a href="/about.html" class="mr-4 hover:underline md:mr-6 ">About</a>
           </li>
           <li>
-              <a href="#" class="mr-4 hover:underline md:mr-6 ">Portfolio</a>
+              <a href="/portfolio.html" class="mr-4 hover:underline md:mr-6 ">Portfolio</a>
           </li>
           <li>
-              <a href="#" class="mr-4 hover:underline md:mr-6">Blog</a>
+              <a href="/blog.html" class="mr-4 hover:underline md:mr-6 ">Blog</a>
           </li>
           <li>
-              <a href="#" class="mr-4 hover:underline md:mr-6">FAQs</a>
+              <a href="/faqs.html" class="mr-4 hover:underline md:mr-6">FAQs</a>
           </li>
           <li>
-              <a href="#" class="mr-4 hover:underline md:mr-6">Contact</a>
+              <a href="/contact.html" class="mr-4 hover:underline md:mr-6">Contact</a>
           </li>
       </ul>
       <span class="text-sm text-gray-500 sm:text-center dark:text-gray-400">© 2026 <a href="#" class="hover:underline">TINYKUBO™</a>. All Rights Reserved.</span>
