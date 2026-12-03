@@ -3,69 +3,162 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
     <title>Portfolio - TINYKUBO</title>
-    <script type="module" src="/assets/js/script.js"></script>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- External JavaScript -->
+    <script type="module" src="/assets/js/gallery-script.js"></script>
   </head>
 
   <body class="min-h-screen flex flex-col">
+    <!-- Header component -->
     <div id="header"></div>
 
-    <main class="relative flex-1">
+    <!-- Main content -->
+    <main class="relative flex-1 py-8">
       <h1 class="text-4xl font-bold text-center text-gray-900 mb-8">
         Portfolio
       </h1>
 
+      <!-- Image gallery -->
       <div class="flex flex-wrap gap-4 bg-gray-100 p-5">
-        <img
-          src="assets/images/Man-with-bass.JPG"
-          alt="Band Photoshoot"
-          class="w-full sm:w-[calc(50%-8px)] lg:w-[calc(25%-12px)] aspect-[4/3] object-cover object-[50%_15%] rounded-lg"
-        />
+        <!-- Image 1 -->
+        <a
+          href="assets/images/Man-with-bass.JPG"
+          data-lightbox
+          class="block w-full sm:w-[calc(50%-8px)] lg:w-[calc(25%-12px)]"
+        >
+          <img
+            src="assets/images/Man-with-bass.JPG"
+            alt="Band Photoshoot 1"
+            class="block w-full aspect-[4/3] object-cover object-[50%_15%] rounded-lg cursor-pointer hover:opacity-80 transition"
+          />
+        </a>
 
-        <img
-          src="assets/images/Man-with-bass.JPG"
-          alt="Band Photoshoot"
-          class="w-full sm:w-[calc(50%-8px)] lg:w-[calc(25%-12px)] aspect-[4/3] object-cover object-[50%_15%] rounded-lg"
-        />
+        <!-- Image 2 -->
+        <a
+          href="assets/images/Man-with-bass.JPG"
+          data-lightbox
+          class="block w-full sm:w-[calc(50%-8px)] lg:w-[calc(25%-12px)]"
+        >
+          <img
+            src="assets/images/Man-with-bass.JPG"
+            alt="Band Photoshoot 2"
+            class="block w-full aspect-[4/3] object-cover object-[50%_15%] rounded-lg cursor-pointer hover:opacity-80 transition"
+          />
+        </a>
 
-        <img
-          src="assets/images/Man-with-bass.JPG"
-          alt="Band Photoshoot"
-          class="w-full sm:w-[calc(50%-8px)] lg:w-[calc(25%-12px)] aspect-[4/3] object-cover object-[50%_15%] rounded-lg"
-        />
+        <!-- Image 3 -->
+        <a
+          href="assets/images/Man-with-bass.JPG"
+          data-lightbox
+          class="block w-full sm:w-[calc(50%-8px)] lg:w-[calc(25%-12px)]"
+        >
+          <img
+            src="assets/images/Man-with-bass.JPG"
+            alt="Band Photoshoot 3"
+            class="block w-full aspect-[4/3] object-cover object-[50%_15%] rounded-lg cursor-pointer hover:opacity-80 transition"
+          />
+        </a>
 
-        <img
-          src="assets/images/Man-with-bass.JPG"
-          alt="Band Photoshoot"
-          class="w-full sm:w-[calc(50%-8px)] lg:w-[calc(25%-12px)] aspect-[4/3] object-cover object-[50%_15%] rounded-lg"
-        />
+        <!-- Image 4 -->
+        <a
+          href="assets/images/Man-with-bass.JPG"
+          data-lightbox
+          class="block w-full sm:w-[calc(50%-8px)] lg:w-[calc(25%-12px)]"
+        >
+          <img
+            src="assets/images/Man-with-bass.JPG"
+            alt="Band Photoshoot 4"
+            class="block w-full aspect-[4/3] object-cover object-[50%_15%] rounded-lg cursor-pointer hover:opacity-80 transition"
+          />
+        </a>
 
-        <img
-          src="assets/images/Man-with-bass.JPG"
-          alt="Band Photoshoot"
-          class="w-full sm:w-[calc(50%-8px)] lg:w-[calc(25%-12px)] aspect-[4/3] object-cover object-[50%_15%] rounded-lg"
-        />
+        <!-- Image 5 -->
+        <a
+          href="assets/images/Man-with-bass.JPG"
+          data-lightbox
+          class="block w-full sm:w-[calc(50%-8px)] lg:w-[calc(25%-12px)]"
+        >
+          <img
+            src="assets/images/Man-with-bass.JPG"
+            alt="Band Photoshoot 5"
+            class="block w-full aspect-[4/3] object-cover object-[50%_15%] rounded-lg cursor-pointer hover:opacity-80 transition"
+          />
+        </a>
 
-        <img
-          src="assets/images/Man-with-bass.JPG"
-          alt="Band Photoshoot"
-          class="w-full sm:w-[calc(50%-8px)] lg:w-[calc(25%-12px)] aspect-[4/3] object-cover object-[50%_15%] rounded-lg"
-        />
+        <!-- Image 6 -->
+        <a
+          href="assets/images/Man-with-bass.JPG"
+          data-lightbox
+          class="block w-full sm:w-[calc(50%-8px)] lg:w-[calc(25%-12px)]"
+        >
+          <img
+            src="assets/images/Man-with-bass.JPG"
+            alt="Band Photoshoot 6"
+            class="block w-full aspect-[4/3] object-cover object-[50%_15%] rounded-lg cursor-pointer hover:opacity-80 transition"
+          />
+        </a>
 
-        <img
-          src="assets/images/Man-with-bass.JPG"
-          alt="Band Photoshoot"
-          class="w-full sm:w-[calc(50%-8px)] lg:w-[calc(25%-12px)] aspect-[4/3] object-cover object-[50%_15%] rounded-lg"
-        />
+        <!-- Image 7 -->
+        <a
+          href="assets/images/Man-with-bass.JPG"
+          data-lightbox
+          class="block w-full sm:w-[calc(50%-8px)] lg:w-[calc(25%-12px)]"
+        >
+          <img
+            src="assets/images/Man-with-bass.JPG"
+            alt="Band Photoshoot 7"
+            class="block w-full aspect-[4/3] object-cover object-[50%_15%] rounded-lg cursor-pointer hover:opacity-80 transition"
+          />
+        </a>
 
+        <!-- Image 8 -->
+        <a
+          href="assets/images/Man-with-bass.JPG"
+          data-lightbox
+          class="block w-full sm:w-[calc(50%-8px)] lg:w-[calc(25%-12px)]"
+        >
+          <img
+            src="assets/images/Man-with-bass.JPG"
+            alt="Band Photoshoot 8"
+            class="block w-full aspect-[4/3] object-cover object-[50%_15%] rounded-lg cursor-pointer hover:opacity-80 transition"
+          />
+        </a>
+      </div>
+
+      <!-- Lightbox popup -->
+      <div
+        id="lightbox"
+        class="fixed inset-0 bg-black/90 hidden items-center justify-center z-50 p-4"
+        role="dialog"
+        aria-modal="true"
+        aria-label="Enlarged gallery image"
+      >
+        <!-- Close button -->
+        <button
+          id="lightbox-close"
+          class="absolute top-5 right-6 text-white text-4xl hover:text-gray-300"
+          aria-label="Close popup"
+          type="button"
+        >
+          &times;
+        </button>
+
+        <!-- Enlarged image -->
         <img
-          src="assets/images/Man-with-bass.JPG"
-          alt="Band Photoshoot"
-          class="w-full sm:w-[calc(50%-8px)] lg:w-[calc(25%-12px)] aspect-[4/3] object-cover object-[50%_15%] rounded-lg"
+          id="lightbox-image"
+          src=""
+          alt="Enlarged gallery image"
+          class="max-w-full max-h-[90vh] object-contain rounded-lg"
         />
       </div>
     </main>
 
+    <!-- Footer component -->
     <div id="footer"></div>
   </body>
 </html>
